@@ -1,6 +1,6 @@
 # Hi, I'm Elior Dana 👋
 
-## Backend / AI Systems Engineer
+## Backend / AI Engineer
 
 I build **production AI systems**: agentic LLM applications, tool-calling workflows, and retrieval-augmented generation (RAG) pipelines, on top of distributed microservices and scalable infrastructure across cloud (AWS Bedrock, GCP) and on-prem / air-gapped environments.
 
